@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>setocole — Setouchi Art Collective | AI × Art Lab</title>
-<meta name="description" content="Setouchi Art Collective (setocole) — AI × Art Lab.">
+<title>setocole lab — AI × Contemporary Art | Setouchi Art Collective Inc.</title>
+<meta name="description" content="setocole lab: experiments between AI and contemporary art, run by Setouchi Art Collective Inc.">
 <style>
   :root { --ink:#f2efe9; --mute:#9a978f; --soft:#cfccc5; --line:rgba(242,239,233,.14); --bg:#0b0b0d; --acc:#c9b6ff; --acc2:#7fe3d2; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -18,7 +18,9 @@
   .wrap { position:relative; z-index:2; max-width:1120px; margin:0 auto; padding:0 6vw; }
   header { position:fixed; top:0; left:0; right:0; z-index:5; display:flex; justify-content:space-between; align-items:center;
            padding:22px 6vw; font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:var(--mute);
-           background:linear-gradient(#0b0b0dcc,#0b0b0d00); }
+           background:rgba(11,11,13,.72); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
+  .lab-tag { color:var(--acc2); margin-left:.4em; }
+  .en-body { font-size:13px; color:var(--mute); }
   header b { color:var(--ink); font-weight:500; }
   header nav a { margin-left:28px; text-decoration:none; }
   header nav a:hover { color:var(--ink); }
@@ -80,49 +82,41 @@
 <canvas id="c"></canvas>
 <div class="grain"></div>
 
-<header><b>setocole</b><nav><a href="#about">About</a><a href="#services">Services</a><a href="#lab">AI Lab</a><a href="https://www.setocole.com/">Official site ↗</a></nav></header>
+<header><b>setocole <span class="lab-tag">lab</span></b><nav><a href="#statement">Statement</a><a href="#experiments">Experiments</a><a href="#tools">Tools</a><a href="https://www.setocole.com/">Setouchi Art Collective ↗</a></nav></header>
 
 <div class="hero">
-  <div class="photo" role="img" aria-label="Setouchi Art Collective art installation"></div>
+  <div class="photo" role="img" aria-label="Art installation by Setouchi Art Collective"></div>
   <div class="veil"></div>
   <div class="wrap inner">
-    <p class="eyebrow">SETOUCHI ART COLLECTIVE — AI × ART LAB</p>
-    <h1 class="serif">seto<em>cole</em></h1>
-    <div class="lead"><span class="jp serif">アートで空気を変える</span><span class="en">Art changes the mood of a space.</span></div>
+    <p class="eyebrow">AI × CONTEMPORARY ART — EXPERIMENTS</p>
+    <h1 class="serif">seto<em>cole</em> lab</h1>
+    <div class="lead"><span class="jp serif">機械の目で、もう一度アートを見る。</span><span class="en">An open notebook of experiments between AI and contemporary art.</span></div>
   </div>
 </div>
 
 <main class="wrap">
-  <section id="about">
-    <h2>About</h2>
+  <section id="statement">
+    <h2>Statement</h2>
     <div>
-      <p class="big serif">瀬戸内を拠点に活動する<br>アーティストネットワーク。</p>
-      <p class="body">瀬戸内アートコレクティブは、地域の方々と協同し、さまざまなアートプロジェクトやパブリックアートを手掛けています。このサイトでは、そこから生まれる AI と表現の実験を記録しています。</p>
-      <a class="more" href="https://www.setocole.com/">setocole.com ↗</a>
+      <p class="big serif">完成品ではなく、<br>試行錯誤そのものを置いておく場所。</p>
+      <p class="body">setocole lab は、Setouchi Art Collective Inc. が運営する、AI と現代アートの実験の場です。生成モデルを道具としてだけでなく、作品を考えるための相手として扱い、その過程やつまずき、使った仕組みを記録していきます。</p>
+      <p class="body en-body">A lab run by Setouchi Art Collective Inc. We treat generative models not only as tools but as collaborators for thinking about artworks, and keep notes on the process, the failures and the systems behind them.</p>
     </div>
   </section>
 
-  <section id="services">
-    <h2>Services</h2>
+  <section id="experiments">
+    <h2>Experiments</h2>
     <div class="services">
-      <a class="svc" href="https://www.setocole.com/"><span class="no">01</span><h3 class="serif">Art Subscription</h3><p>オフィスを彩るアートのサブスクリプションサービス。</p></a>
-      <a class="svc" href="https://www.setocole.com/"><span class="no">02</span><h3 class="serif">Art Planning</h3><p>アート作品やアートプログラム提供のご相談を承っています。</p></a>
-      <a class="svc" href="https://www.setocole.com/"><span class="no">03</span><h3 class="serif">Online Store</h3><p>アーティスト作品をオンラインでご購入いただけます。</p></a>
+      <div class="svc"><span class="no">01</span><h3 class="serif">Generative Image</h3><p>画像生成モデルとLoRAで、キャラクターや作品世界の一貫性をどこまで保てるかを試す。</p></div>
+      <div class="svc"><span class="no">02</span><h3 class="serif">Image to Motion</h3><p>一枚の静止画に、風や雨、まばたきといった小さな時間を与える。</p></div>
+      <div class="svc"><span class="no">03</span><h3 class="serif">Workflow</h3><p>クラウドGPU、ノートブック、ストレージをつなぐ、制作のための小さな仕組みづくり。</p></div>
     </div>
   </section>
 
-  <section id="events">
-    <h2>Events</h2>
-    <a class="feature" href="https://www.setocole.com/">
-      <div class="img" role="img" aria-label="Cross Cultural Room Exchange S2 in Ogijima"></div>
-      <div><h3 class="serif">Cross Cultural Room Exchange S2 in Ogijima</h3><p>台北と瀬戸内 — 記憶と対話の帰国展</p><span class="more">More events ↗</span></div>
-    </a>
-  </section>
-
-  <section id="lab" class="lab">
-    <h2>AI Lab</h2>
+  <section id="tools" class="lab">
+    <h2>Tools</h2>
     <div>
-      <span class="pill">Tool</span>
+      <span class="pill">Personal tool</span>
       <h3 class="serif">Colab Drive Access</h3>
       <p class="body">A personal utility that lets the owner's own Google Colab notebooks read and write files in the owner's own Google Drive, for image and video generation workflows. It is not offered to other users.</p>
       <a class="more" href="privacy.html">Privacy Policy →</a>
@@ -130,8 +124,8 @@
   </section>
 
   <footer>
-    <span>© 2026 Setouchi Art Collective</span>
-    <span><a href="https://instagram.com/setocole">Instagram</a><a href="https://www.facebook.com/setocole/">Facebook</a><a href="https://www.youtube.com/@setouchiartcollective5201">YouTube</a><a href="privacy.html">Privacy</a></span>
+    <span>© 2026 Setouchi Art Collective Inc.</span>
+    <span><a href="https://www.setocole.com/">setocole.com</a><a href="https://instagram.com/setocole">Instagram</a><a href="privacy.html">Privacy</a></span>
   </footer>
 </main>
 
@@ -143,7 +137,7 @@ function size(){ const d=devicePixelRatio||1; W=innerWidth; H=innerHeight; c.wid
   P=Array.from({length:Math.min(700,(W*H)/2000|0)},()=>({x:Math.random()*W,y:Math.random()*H,h:Math.random()})); }
 function f(px,py){ return Math.sin(px*.0016+t*.25)*Math.cos(py*.0021-t*.18)*3.2+Math.sin((px+py)*.0007+t*.1); }
 function draw(){ t+=.01;
-  x.globalCompositeOperation='destination-out'; x.fillStyle='rgba(0,0,0,.06)'; x.fillRect(0,0,W,H);
+  x.globalCompositeOperation='destination-out'; x.fillStyle='rgba(0,0,0,.12)'; x.fillRect(0,0,W,H);
   x.globalCompositeOperation='lighter';
   for(const p of P){ const a=f(p.x,p.y), nx=p.x+Math.cos(a)*1.1, ny=p.y+Math.sin(a)*1.1;
     x.strokeStyle=`hsla(${255+p.h*110},70%,78%,.16)`; x.lineWidth=.7;
