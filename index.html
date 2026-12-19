@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>setocole lab — AI × Contemporary Art | Setouchi Art Collective Inc.</title>
-<meta name="description" content="setocole lab: experiments between AI and contemporary art, run by Setouchi Art Collective Inc.">
+<title>setocole: serial experiments — AI × Contemporary Art | Setouchi Art Collective Inc.</title>
+<meta name="description" content="setocole: serial experiments — an ongoing, numbered series of studies on AI and contemporary art by Setouchi Art Collective Inc.">
 <style>
   :root { --ink:#f2efe9; --mute:#9a978f; --soft:#cfccc5; --line:rgba(242,239,233,.14); --bg:#0b0b0d; --acc:#c9b6ff; --acc2:#7fe3d2; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -21,6 +21,7 @@
            background:rgba(11,11,13,.72); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
   .lab-tag { color:var(--acc2); margin-left:.4em; }
   .en-body { font-size:13px; color:var(--mute); }
+  .mono { font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace; letter-spacing:.18em; }
   header b { color:var(--ink); font-weight:500; }
   header nav a { margin-left:28px; text-decoration:none; }
   header nav a:hover { color:var(--ink); }
@@ -82,15 +83,15 @@
 <canvas id="c"></canvas>
 <div class="grain"></div>
 
-<header><b>setocole <span class="lab-tag">lab</span></b><nav><a href="#statement">Statement</a><a href="#experiments">Experiments</a><a href="#tools">Tools</a><a href="https://www.setocole.com/">Setouchi Art Collective ↗</a></nav></header>
+<header><b>setocole<span class="lab-tag">: serial experiments</span></b><nav><a href="#statement">Statement</a><a href="#series">Series</a><a href="#tools">Instruments</a><a href="https://www.setocole.com/">Setouchi Art Collective ↗</a></nav></header>
 
 <div class="hero">
   <div class="photo" role="img" aria-label="Art installation by Setouchi Art Collective"></div>
   <div class="veil"></div>
   <div class="wrap inner">
-    <p class="eyebrow">AI × CONTEMPORARY ART — EXPERIMENTS</p>
-    <h1 class="serif">seto<em>cole</em> lab</h1>
-    <div class="lead"><span class="jp serif">機械の目で、もう一度アートを見る。</span><span class="en">An open notebook of experiments between AI and contemporary art.</span></div>
+    <p class="eyebrow mono">SERIAL EXPERIMENTS — AI × CONTEMPORARY ART — SINCE 2026</p>
+    <h1 class="serif">serial <em>experiments</em></h1>
+    <div class="lead"><span class="jp serif">機械の目で、もう一度アートを見る。</span><span class="en">An ongoing, numbered series of studies on AI and contemporary art — by setocole.</span></div>
   </div>
 </div>
 
@@ -98,25 +99,25 @@
   <section id="statement">
     <h2>Statement</h2>
     <div>
-      <p class="big serif">完成品ではなく、<br>試行錯誤そのものを置いておく場所。</p>
-      <p class="body">setocole lab は、Setouchi Art Collective Inc. が運営する、AI と現代アートの実験の場です。生成モデルを道具としてだけでなく、作品を考えるための相手として扱い、その過程やつまずき、使った仕組みを記録していきます。</p>
-      <p class="body en-body">A lab run by Setouchi Art Collective Inc. We treat generative models not only as tools but as collaborators for thinking about artworks, and keep notes on the process, the failures and the systems behind them.</p>
+      <p class="big serif">一つの問いを、<br>番号を振りながら検証しつづける。</p>
+      <p class="body">serial experiments は、Setouchi Art Collective Inc.(setocole)による、AI と現代アートをめぐる連作の研究シリーズです。生成モデルを道具としてだけでなく、作品を考えるための相手として扱い、各回の条件・手法・結果を、番号付きの記録として残していきます。</p>
+      <p class="body en-body">serial experiments is an ongoing series by Setouchi Art Collective Inc. Each entry treats generative models not only as tools but as counterparts for thinking about artworks, and documents its conditions, methods and outcomes as a numbered record.</p>
     </div>
   </section>
 
-  <section id="experiments">
-    <h2>Experiments</h2>
+  <section id="series">
+    <h2>Series</h2>
     <div class="services">
-      <div class="svc"><span class="no">01</span><h3 class="serif">Generative Image</h3><p>画像生成モデルとLoRAで、キャラクターや作品世界の一貫性をどこまで保てるかを試す。</p></div>
-      <div class="svc"><span class="no">02</span><h3 class="serif">Image to Motion</h3><p>一枚の静止画に、風や雨、まばたきといった小さな時間を与える。</p></div>
-      <div class="svc"><span class="no">03</span><h3 class="serif">Workflow</h3><p>クラウドGPU、ノートブック、ストレージをつなぐ、制作のための小さな仕組みづくり。</p></div>
+      <div class="svc"><span class="no mono">EXP.001 — ONGOING</span><h3 class="serif">Identity</h3><p>画像生成モデルとLoRAで、一人の人物像と作品世界の一貫性を、どこまで保てるかを検証する。</p></div>
+      <div class="svc"><span class="no mono">EXP.002 — ONGOING</span><h3 class="serif">Duration</h3><p>一枚の静止画に、風や雨、まばたきといった小さな時間を与え、絵が「続く」ことの意味を探る。</p></div>
+      <div class="svc"><span class="no mono">EXP.003 — ONGOING</span><h3 class="serif">Apparatus</h3><p>クラウドGPU、ノートブック、ストレージをつなぎ、制作そのものを支える装置を設計する。</p></div>
     </div>
   </section>
 
   <section id="tools" class="lab">
-    <h2>Tools</h2>
+    <h2>Instruments</h2>
     <div>
-      <span class="pill">Personal tool</span>
+      <span class="pill mono">INSTRUMENT 01 — PERSONAL USE</span>
       <h3 class="serif">Colab Drive Access</h3>
       <p class="body">A personal utility that lets the owner's own Google Colab notebooks read and write files in the owner's own Google Drive, for image and video generation workflows. It is not offered to other users.</p>
       <a class="more" href="privacy.html">Privacy Policy →</a>
